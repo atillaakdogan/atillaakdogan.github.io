@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7HFKB85BYF.com.atigames.lumora"],
+        "components": [{ "/": "/lumora-site/play*" }]
+      }
+    ]
+  }
+}

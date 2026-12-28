@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.atigames.lumora",
+      "sha256_cert_fingerprints": [
+        "9C:9D:15:A4:C4:0C:C8:DA:43:AA:04:AA:E7:78:D8:58:F8:5F:3A:A7:74:A6:FA:1C:EB:60:5A:B8:6F:9F:F5:79"
+      ]
+    }
+  }
+]
